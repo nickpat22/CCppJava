@@ -10,7 +10,7 @@ Output :  53   (234 - 181)
 
 int Difference(int Arr[], int iLength)
 {
-    return *Arr - (*)
+    return *Arr - (*Arr + iL)
 }
 
 int main()
