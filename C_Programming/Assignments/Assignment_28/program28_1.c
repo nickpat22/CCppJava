@@ -29,9 +29,9 @@ int main()
         return -1;
     }
 
-    printf("Enter %d elements ",iLength);
+    printf("Enter %d elements ",iSize);
 
-    for(iCnt = 0;i<iLength; iCnt++)
+    for(iCnt = 0;i<iC; iCnt++)
     {
         printf("Enter element : %d",iCnt+1);
         scanf("%d",&p[iCnt]);
