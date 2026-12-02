@@ -29,7 +29,7 @@ int main()
         return -1;
     }
 
-    printf("Enter %d elements ",iLen);
+    printf("Enter %d elements ",iLength);
 
     for(iCnt = 0;i<iLength; iCnt++)
     {
