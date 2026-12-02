@@ -31,7 +31,7 @@ int main()
 
     printf("Enter %d elements ",iSize);
 
-    for(iCnt = 0;i<iSize; iCnt++)
+    for(iCnt = 0;iCnt<iSize; iCnt++)
     {
         printf("Enter element : %d",iCnt+1);
         scanf("%d",&p[iCnt]);
