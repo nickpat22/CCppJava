@@ -58,7 +58,7 @@ int main()
 
     iRet = Minimum(p, iSize);
 
-    printf("Largest Number is : %d",iRet);
+    printf("Smallest Number is : %d",iRet);
 
     free(p);
 

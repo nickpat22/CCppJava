@@ -19,7 +19,8 @@ typedef int BOOL;
 int Maxmin(int Arr[], int iLength)
 {
     int iCnt = 0,
-        iMin = 0;
+        iMin = 0,
+        iMax = 0;
 
     iMin = Arr[0];
     for(iCnt = 0; iCnt < iLength; iCnt++)
@@ -28,8 +29,12 @@ int Maxmin(int Arr[], int iLength)
         {
             iMin = Arr[iCnt];
         }
+        if(Arr[iCnt] > iMax)
+        {
+            iMax = Arr[iCnt];
+        }
     }
-    return iMin;
+    return iMax - iMin;
     
 }
 
@@ -59,7 +64,7 @@ int main()
 
     iRet = Maxmin(p, iSize);
 
-    printf("Largest Number is : %d",iRet);
+    printf("Max - Min : %d",iRet);
 
     free(p);
 
