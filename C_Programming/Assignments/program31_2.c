@@ -23,10 +23,10 @@ int Maximum(int Arr[], int iLength)
     {
         if(Arr[iCnt] < iMin)
         {
-            iMax = Arr[iCnt];
+            iMin = Arr[iCnt];
         }
     }
-    return iMax;
+    return iMin;
     
 }
 
