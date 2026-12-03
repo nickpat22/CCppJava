@@ -15,7 +15,7 @@ Output :  3
 
 typedef int BOOL;
 
-int Maximum(int Arr[], int iLength)
+int Minimum(int Arr[], int iLength)
 {
     int iCnt = 0,
         iMin = 0;
