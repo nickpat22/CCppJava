@@ -57,7 +57,7 @@ int main()
         scanf("%d",&p[iCnt]);
     }
 
-    iRet = Minimum(p, iSize);
+    iRet = Maxmin(p, iSize);
 
     printf("Largest Number is : %d",iRet);
 
