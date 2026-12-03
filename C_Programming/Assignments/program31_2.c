@@ -21,7 +21,7 @@ int Maximum(int Arr[], int iLength)
         iMax = 0;
     for(iCnt = 0; iCnt < iLength; iCnt++)
     {
-        if(Arr[iCnt] > iMax)
+        if(Arr[iCnt] < iMax)
         {
             iMax = Arr[iCnt];
         }
