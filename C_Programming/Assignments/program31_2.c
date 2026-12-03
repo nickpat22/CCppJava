@@ -18,10 +18,10 @@ typedef int BOOL;
 int Maximum(int Arr[], int iLength)
 {
     int iCnt = 0,
-        iMax = 0;
+        iMin = 0;
     for(iCnt = 0; iCnt < iLength; iCnt++)
     {
-        if(Arr[iCnt] < iMax)
+        if(Arr[iCnt] < iMin)
         {
             iMax = Arr[iCnt];
         }
