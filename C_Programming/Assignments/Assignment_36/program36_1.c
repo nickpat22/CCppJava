@@ -68,8 +68,9 @@ int main()
     InsertFirst(&First, 30);
     InsertFirst(&First, 40);
     InsertFirst(&First, 50);
-    InsertFirst(&First, 30);
     InsertFirst(&First, 70);
+    InsertFirst(&First, 30);
+
 
     iRet = SearchFirstOcc(First, ivalue);
     printf("Position at which %d occured is : %d",ivalue,iRet);
