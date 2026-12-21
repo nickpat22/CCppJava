@@ -39,6 +39,9 @@ void InsertFirst(PPNODE Head, int no)
 int SearchFirstOcc(PNODE Head, int no)
 {
     int iCount = 0;
+    if(Head == NULL)
+    {
+            break;        }
     while((Head)->Next != NULL)
     {
         iCount ++;
