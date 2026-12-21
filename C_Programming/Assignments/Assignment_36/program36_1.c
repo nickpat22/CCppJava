@@ -51,7 +51,7 @@ int SearchFirstOcc(PNODE Head, int no)
         {
             break;
         }
-        if 
+        if(Head->Data)
         {
             
         }
