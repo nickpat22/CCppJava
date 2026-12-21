@@ -43,7 +43,7 @@ int SearchFirstOcc(PNODE Head, int no)
     {
         return ;
     }
-    while((Head)->data != NULL)
+    while((Head)->Next != NULL)
     {
         iCount ++;
 
