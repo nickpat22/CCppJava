@@ -59,7 +59,7 @@ int SearchFirstOcc(PNODE Head, int no)
             Head = Head->Next;
 
         }
-    }
+
     
     return iCount;   
 }
