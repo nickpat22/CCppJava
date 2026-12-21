@@ -65,11 +65,11 @@ int main()
 
     InsertFirst(&First, 10);
     InsertFirst(&First, 20);
-    InsertFirst(&First, 30);
-    InsertFirst(&First, 40);
-    InsertFirst(&First, 50);
     InsertFirst(&First, 70);
     InsertFirst(&First, 30);
+    InsertFirst(&First, 50);
+    InsertFirst(&First, 40);
+
 
 
     iRet = SearchFirstOcc(First, ivalue);
