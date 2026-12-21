@@ -44,7 +44,7 @@ int SearchFirstOcc(PNODE Head, int no)
         iCount ++;
         if(Head == NULL)
         {
-            printf
+            break;
         }
         if(Head->Data == no)
         {
