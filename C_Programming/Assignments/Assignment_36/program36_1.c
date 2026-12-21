@@ -53,8 +53,9 @@ int SearchFirstOcc(PNODE Head, int no)
         }
         else
         {
-            Head = Head->Next;
+            
         }
+        Head = Head->Next;
 
     }
     
