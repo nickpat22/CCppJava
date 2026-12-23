@@ -39,7 +39,7 @@ void InsertFirst(PPNODE Head, int no)
 int SearchFirstOcc(PNODE Head, int no)
 {
     int iCount = 0;
-
+    iCount = 1;
     while(Head != NULL)
         {
             iCount ++;
@@ -61,6 +61,15 @@ int main()
     PNODE First = NULL;
     int iRet = 0;
     int ivalue = 30;
+
+    InsertFirst(&First, 10);
+    InsertFirst(&First, 20);
+    InsertFirst(&First, 30);
+    InsertFirst(&First, 40);
+    InsertFirst(&First, 50);
+    InsertFirst(&First, 30);
+    InsertFirst(&First, 70);
+
 
     iRet = SearchFirstOcc(First, ivalue);
     printf("Position at which %d occured is : %d",ivalue,iRet);
